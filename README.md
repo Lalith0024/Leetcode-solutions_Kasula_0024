@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0877-stone-game](https://github.com/Lalith0024/Leetcode-backup/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Lalith0024/Leetcode-backup/tree/master/1140-stone-game-ii) |
 | [1267-count-servers-that-communicate](https://github.com/Lalith0024/Leetcode-backup/tree/master/1267-count-servers-that-communicate) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Lalith0024/Leetcode-backup/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1406-stone-game-iii](https://github.com/Lalith0024/Leetcode-backup/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/Lalith0024/Leetcode-backup/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Lalith0024/Leetcode-backup/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Lalith0024/Leetcode-backup/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/Lalith0024/Leetcode-backup/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/Lalith0024/Leetcode-backup/tree/master/1140-stone-game-ii) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/Lalith0024/Leetcode-backup/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Lalith0024/Leetcode-backup/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1406-stone-game-iii](https://github.com/Lalith0024/Leetcode-backup/tree/master/1406-stone-game-iii) |
 | [1563-stone-game-v](https://github.com/Lalith0024/Leetcode-backup/tree/master/1563-stone-game-v) |
