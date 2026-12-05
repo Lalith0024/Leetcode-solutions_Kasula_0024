@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/Lalith0024/Leetcode-backup/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/Lalith0024/Leetcode-backup/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Lalith0024/Leetcode-backup/tree/master/3501-maximize-active-section-with-trade-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Lalith0024/Leetcode-backup/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/Lalith0024/Leetcode-backup/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/Lalith0024/Leetcode-backup/tree/master/3863-minimum-operations-to-sort-a-string) |
 ## Binary Search
@@ -345,6 +346,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Lalith0024/Leetcode-backup/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Lalith0024/Leetcode-backup/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Lalith0024/Leetcode-backup/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Lalith0024/Leetcode-backup/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -408,4 +410,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Lalith0024/Leetcode-backup/tree/master/1201-ugly-number-iii) |
+## Simulation
+|  |
+| ------- |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Lalith0024/Leetcode-backup/tree/master/3561-resulting-string-after-adjacent-removals) |
 <!---LeetCode Topics End-->
