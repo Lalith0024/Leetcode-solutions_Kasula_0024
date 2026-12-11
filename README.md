@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [1615-maximal-network-rank](https://github.com/Lalith0024/Leetcode-backup/tree/master/1615-maximal-network-rank) |
 | [2076-process-restricted-friend-requests](https://github.com/Lalith0024/Leetcode-backup/tree/master/2076-process-restricted-friend-requests) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Lalith0024/Leetcode-backup/tree/master/2097-valid-arrangement-of-pairs) |
 | [3310-remove-methods-from-project](https://github.com/Lalith0024/Leetcode-backup/tree/master/3310-remove-methods-from-project) |
