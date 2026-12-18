@@ -193,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Lalith0024/Leetcode-backup/tree/master/0169-majority-element) |
 | [1267-count-servers-that-communicate](https://github.com/Lalith0024/Leetcode-backup/tree/master/1267-count-servers-that-communicate) |
+| [1603-design-parking-system](https://github.com/Lalith0024/Leetcode-backup/tree/master/1603-design-parking-system) |
 | [2029-stone-game-ix](https://github.com/Lalith0024/Leetcode-backup/tree/master/2029-stone-game-ix) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/Lalith0024/Leetcode-backup/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 ## Dynamic Programming
@@ -411,6 +412,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Lalith0024/Leetcode-backup/tree/master/1357-apply-discount-every-n-orders) |
+| [1603-design-parking-system](https://github.com/Lalith0024/Leetcode-backup/tree/master/1603-design-parking-system) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -430,6 +432,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [1603-design-parking-system](https://github.com/Lalith0024/Leetcode-backup/tree/master/1603-design-parking-system) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Lalith0024/Leetcode-backup/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Eulerian Circuit
 |  |
